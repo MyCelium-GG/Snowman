@@ -1,5 +1,6 @@
 package my.celium.org.snowmen;
 
+import my.celium.org.snowmen.compat.Dyes;
 import com.mojang.math.Transformation;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -1236,7 +1237,7 @@ public final class Snowman {
         } catch (NumberFormatException e) {
             for (DyeColor color : DyeColor.values()) {
                 if (color.getSerializedName().equals(saved)) {
-                    return color.getTextureDiffuseColor() & 0xFFFFFF;
+                    return Dyes.textureColor(color) & 0xFFFFFF;
                 }
             }
             return ScarfItem.DEFAULT_COLOR;
