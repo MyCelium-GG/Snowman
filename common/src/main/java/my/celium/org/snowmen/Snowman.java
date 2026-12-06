@@ -782,7 +782,8 @@ public final class Snowman {
 
     /** The rotate key: turns the finished snowman the player looks at, or the closest one. */
     public static void rotateNear(ServerPlayer player, boolean back) {
-        if (player == null || !(player.level() instanceof ServerLevel level) || player.isSpectator()) {
+        // Turning a snowman is building: not in adventure mode, not inside spawn protection.
+        if (player == null || !(player.level() instanceof ServerLevel level) || player.isSpectator() || !player.mayBuild()) {
             return;
         }
         Interaction best = null;
@@ -791,7 +792,7 @@ public final class Snowman {
         Vec3 look = player.getLookAngle();
         for (Interaction root : level.getEntitiesOfClass(Interaction.class,
                 player.getBoundingBox().inflate(ROTATE_RANGE))) {
-            if (!isRoot(root) || !State.read(root.entityTags()).complete()) {
+            if (!isRoot(root) || !State.read(root.entityTags()).complete() || !level.mayInteract(player, root.blockPosition())) {
                 continue;
             }
             Vec3 to = root.position().add(0, 1, 0).subtract(eye);

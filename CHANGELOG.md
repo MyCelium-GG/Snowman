@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+- Turning a snowman needs build rights, like placing a block: not in adventure mode and not inside spawn protection.
+
 ## [1.2.1] - 2026-11-24
 
 ### Fixed
