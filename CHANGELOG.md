@@ -1,6 +1,12 @@
 # Changelog
 
-## [Unreleased]
+## [1.3.0] - 2026-12-08
+
+### Added
+- Minecraft 26.4 support on Fabric. Forge and NeoForge follow as soon as they support 26.4.
+
+### Changed
+- Requires Mycel 1.8.0 or newer.
 
 ### Fixed
 - Turning a snowman needs build rights, like placing a block: not in adventure mode and not inside spawn protection.
