@@ -38,6 +38,6 @@ Every snowman turns out different, because you decide how big each snowball gets
 - Scarf recipe: three wool in a row, one more under the right end; dye it like leather armor
 - Settings: turn melting, the snow trail, the running light colours or the snowball throwing off, or change how big snowballs can grow
 - Install it on the server and on every client: it adds new items
-- Fabric, Forge and NeoForge, Minecraft 26.1 to 26.3
+- Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it)
 - Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel). Without it the game still starts, and Snowman tells you in chat that Mycel is missing
 - In 11 languages: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese and Simplified Chinese
