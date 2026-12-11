@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.2] - 2026-12-11
+
+### Added
+- Forge support on Minecraft 26.4.
+
+### Changed
+- Requires Mycel 1.8.2 or newer.
+
 ## [1.3.1] - 2026-12-09
 
 ### Added
