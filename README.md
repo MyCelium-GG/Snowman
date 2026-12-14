@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/header.svg" alt="Snowman" width="100%">
-</p>
+![Snowman](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/snowman"><img src="https://img.shields.io/curseforge/dt/1800279?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,38 +11,83 @@
   <a href="https://github.com/MyCelium-GG/Snowman/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Snowman?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/d2e2d2ba2c74/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/snowmen/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/about-the-mod.svg)
+![A snowman with a top hat and a red scarf in falling snow](docs/img/page/snowman.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/about.svg" alt="Snowman Roll a snowball through the snow until it is big enough, stack three, and decorate it. Every snowman turns out different, because you decide how big each snowball gets." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![A snowman with a top hat and a red scarf in falling snow](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/snowman.png)
+In vanilla a snow golem is two snow blocks and a pumpkin. With this mod you build a real snowman by hand. Roll snowballs through the snow until they're big enough, stack them and decorate the result however you like.
 
-![How it works](https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/how-it-works.svg)
+![How to build one](docs/img/page/h-how-to-build-one.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/how-it-works-box.svg" alt="Pack a snowball: Right-click snow with an empty hand. Roll it: Walk into it to push it, or hit it to kick it away. It rolls smoothly in any direction, slides along walls and rolls down drops, but never uphill. Every block of snow it rolls over adds one size, with no size limit, and leaves bare ground behind. Pick it up: Right-click a snowball with an empty hand. It becomes a Rolled Snowball item t" width="100%">
+1. Right-click snow with an empty hand to pack a snowball
+2. Walk into it to roll it. It grows with every block of snow and leaves a trail of grass behind
+3. Right-click to pick it up, then right-click a bigger one to put it on top. Three make a snowman, five are the limit
+4. Right-click your snowman with things to decorate it
 
-![Snowballs rolled through snow, each leaving a trail of grass](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/rolling.png)
+There's no limit to how big a snowball can get, so go ahead and build a giant.
 
-![Decorating](https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/decorating.svg)
+![Snowballs rolled through snow, each leaving a trail of grass](docs/img/page/rolling.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/decorating-box.svg" alt="Coal or charcoal: Goes where you aim. On the head: eyes first, then a smile. On the body: up to three buttons. A carrot: The nose. Sticks: Up to two arms. Fairy Lights: A string of coloured bulbs wound around the snowman. They glow in the dark and the colours run along the string. A Scarf: Knitted, with a hanging end. Dye it any colour, like leather armor. A Top Hat or a Santa Hat: A snowman weari" width="100%">
+![Decorate it](docs/img/page/h-decorate-it.png)
 
-![A snowman wearing a carved pumpkin as its head](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/pumpkin.png)
+Coal makes the eyes, the smile and the buttons. A carrot is the nose, and sticks are the arms. Add a Scarf in any color and Fairy Lights that glow at night.
 
-![Recipes](https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/recipes.svg)
+For the head there's a Top Hat and a Santa Hat, but anything works: a bucket, a pumpkin, a flower or a helmet. Press **R** to turn your snowman, and sneak and right-click to take things off again.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/recipes-box.svg" alt="Fairy Lights: String, glowstone dust and string in a row. Santa Hat: White wool in the top right corner, red wool in the middle, three white wool at the bottom. Top Hat: Black wool on top, red dye in the middle, three black wool at the bottom. Scarf: Three wool in a row and one more under the right end. Craft it with any dye to colour it." width="100%">
+![A snowman wearing a carved pumpkin as its head](docs/img/page/pumpkin.png)
 
-![Rolled Snowballs of different sizes and a Top Hat in the inventory](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/items.png)
+![It fights back](docs/img/page/h-it-fights-back.png)
 
-![Settings](https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/settings.svg)
+Hit a snowman with eyes and it throws a snowball at you. Hit it twice and it falls over, and you get everything back.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/settings-table.svg" alt="Settings table: Melting, On, Snowmen slowly melt where a snow golem would, unless they wear a Top Hat or a Santa Hat; Ball size limit, 0 (no limit), How big a snowball can grow while rolling; Max stack height, 5, How many snowballs can be stacked (3 to 32); Snow trail, On, Rolling picks up the snow and leaves bare ground behind; Rotate hint, On, Shows &quot;Press R to turn the snowman&quot; next to a finished snowman; Ligh" width="100%">
+In deserts and in the Nether snowmen slowly melt, unless they wear a Top Hat or a Santa Hat. There are also seven advancements to find.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/settings-box.svg" alt="Change them with /mycel set snowmen <key> <value>, or in the config screen from the mod list on Forge and NeoForge." width="100%">
+![Recipes](docs/img/page/h-recipes.png)
 
-![Good to know](https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/good-to-know.svg)
+- **Top Hat**: black wool on top, red dye in the middle, three black wool at the bottom
+- **Santa Hat**: white wool in the top right corner, red wool in the middle, three white wool at the bottom
+- **Scarf**: three wool in a row and one more under the right end. Dye it like leather armor
+- **Fairy Lights**: string, glowstone dust and string in a row
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Snowman/334d80f4e974/docs/img/banners/good-to-know-box.svg" alt="Seven advancements in their own Snowman tab, from packing your first snowball to a fully dressed snowman. Install it on the server and on every client: it adds five items, the Rolled Snowball, the Top Hat, the Santa Hat, the Scarf and the Fairy Lights. Every action has its own snowy sound, with subtitles. Snowmen are made of vanilla display entities. Without Mycel the game still starts: Snowman st" width="100%">
+![How to install](docs/img/page/h-how-to-install.png)
+
+Put Snowman and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, the server and every player need both mods.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+![Settings](docs/img/page/h-settings.png)
+
+The settings are in `config/snowmen.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set snowmen`.
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `melting` | `true` | Snowmen and snowballs slowly melt where a snow golem would melt, like deserts and the Nether, unless they wear a Top Hat or a Santa Hat. |
+| `ballSizeLimit` | `0` | How big a snowball can grow while rolling. 0 means no limit. |
+| `maxStackHeight` | `5` | How many snowballs can be stacked, 3 to 32. Three make a snowman. |
+| `snowTrail` | `true` | Rolling picks up the snow and leaves bare ground behind. |
+| `rotateHint` | `true` | Shows "Press R to turn the snowman" above the hotbar next to a finished snowman. |
+| `lightsChase` | `true` | Fairy lights on a snowman change colour one after another, like real Christmas lights. |
+| `throwBack` | `true` | A snowman with eyes throws a snowball back when you hit it once. |
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/snowmen/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/myceliumggs-christmas-presents"><img src="docs/img/page/b-christmas-presents.png" alt="Christmas Presents" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-pets"><img src="docs/img/page/b-better-pets.png" alt="Better Pets" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/dark-mode"><img src="docs/img/page/b-dark-mode.png" alt="Dark Mode" height="45"></a>
+</p>

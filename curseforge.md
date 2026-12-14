@@ -1,43 +1,58 @@
-# Snowman
+![Snowman](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/title.png)
 
-**Snowman** is a Minecraft mod that lets you build real snowmen by hand. Pack a snowball from snow, roll it through the snow so it grows bigger with every block, stack three snowballs on top of each other, and decorate your snowman with coal eyes and buttons, a carrot nose, stick arms, a knitted scarf and a hat. It adds five new items: the Rolled Snowball, the craftable Top Hat and Santa Hat, the dyeable Scarf and glowing Fairy Lights.
+[![Wiki](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/row-wiki.png)](https://wiki.mycelium-gg.org/snowmen/)[![Get Mycel](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/row-mycel.png)](https://www.curseforge.com/minecraft/mc-mods/mycel)
 
-![A snowman with a top hat and a red scarf in falling snow](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/snowman.png)
+![A snowman with a top hat and a red scarf in falling snow](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/snowman.png)
 
-## How it works
+![What it does](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/h-what-it-does.png)
 
-1. **Pack a snowball:** right-click snow with an empty hand
-2. **Roll it:** walk into it to push it through the snow, or hit it to kick it. It grows with every block of snow it picks up and leaves a trail of grass behind. There's no size limit, so go build a giant
-3. **Stack it:** right-click a snowball to pick it up, then right-click a bigger (or same-size) one to put it on top. Three make a snowman, and you can go up to five for a really tall one
-4. **Decorate it:** right-click your finished snowman with
-   - **coal** for eyes and a smile on the head, and buttons on the body
-   - a **carrot** for the nose
-   - **sticks** for arms
-   - a knitted **Scarf**, in any colour you dye it
-   - **Fairy Lights** that glow at night, with colours running along the string
-   - a **Top Hat** or a **Santa Hat** you can craft, and your snowman never melts
-   - **anything else** for a hat: a bucket, a pumpkin, a flower, a helmet
+#### In vanilla a snow golem is two snow blocks and a pumpkin. With this mod you build a real snowman by hand. Roll snowballs through the snow until they're big enough, stack them and decorate the result however you like.
 
-![A snowman wearing a carved pumpkin as its head](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/pumpkin.png)
+![How to build one](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/h-how-to-build-one.png)
 
-Every snowman turns out different, because you decide how big each snowball gets. Picked-up snowballs keep their size, and you can see it in your inventory.
+1. Right-click snow with an empty hand to pack a snowball
+2. Walk into it to roll it. It grows with every block of snow and leaves a trail of grass behind
+3. Right-click to pick it up, then right-click a bigger one to put it on top. Three make a snowman, five are the limit
+4. Right-click your snowman with things to decorate it
 
-![Snowballs rolled through snow, each leaving a trail of grass](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/rolling.png)
+#### There's no limit to how big a snowball can get, so go ahead and build a giant.
 
-## Good to know
+![Snowballs rolled through snow, each leaving a trail of grass](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/rolling.png)
 
-- Press **R** next to your snowman to turn it
-- Snowy sounds for every step
-- Sneak and right-click to take decorations off again
-- Hit a snowman with eyes once and it throws a snowball back at you. Hit it twice to knock it over and get everything back
-- Seven advancements in their own Snowman tab
-- Snowmen slowly melt in deserts and the Nether, unless they wear a Top Hat or a Santa Hat
-- Top Hat recipe: black wool on top, red dye in the middle, three black wool at the bottom
-- Santa Hat recipe: white wool in the top right corner, red wool in the middle, three white wool at the bottom
-- Fairy Lights recipe: string, glowstone dust, string in a row
-- Scarf recipe: three wool in a row, one more under the right end; dye it like leather armor
-- Settings: turn melting, the snow trail, the running light colours or the snowball throwing off, or change how big snowballs can grow
-- Install it on the server and on every client: it adds new items
-- Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it)
-- Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel). Without it the game still starts, and Snowman tells you in chat that Mycel is missing
-- In 11 languages: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese and Simplified Chinese
+![Decorate it](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/h-decorate-it.png)
+
+#### Coal makes the eyes, the smile and the buttons. A carrot is the nose, and sticks are the arms. Add a Scarf in any color and Fairy Lights that glow at night.
+
+#### For the head there's a Top Hat and a Santa Hat, but anything works: a bucket, a pumpkin, a flower or a helmet. Press **R** to turn your snowman, and sneak and right-click to take things off again.
+
+![A snowman wearing a carved pumpkin as its head](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/pumpkin.png)
+
+![It fights back](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/h-it-fights-back.png)
+
+#### Hit a snowman with eyes and it throws a snowball at you. Hit it twice and it falls over, and you get everything back.
+
+#### In deserts and in the Nether snowmen slowly melt, unless they wear a Top Hat or a Santa Hat. There are also seven advancements to find.
+
+![Recipes](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/h-recipes.png)
+
+- **Top Hat**: black wool on top, red dye in the middle, three black wool at the bottom
+- **Santa Hat**: white wool in the top right corner, red wool in the middle, three white wool at the bottom
+- **Scarf**: three wool in a row and one more under the right end. Dye it like leather armor
+- **Fairy Lights**: string, glowstone dust and string in a row
+
+![How to install](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/h-how-to-install.png)
+
+#### Put Snowman and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, the server and every player need both mods.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+#### Every detail is on the wiki.
+
+[![Wiki](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/row-wiki.png)](https://wiki.mycelium-gg.org/snowmen/)[![Get Mycel](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/row-mycel.png)](https://www.curseforge.com/minecraft/mc-mods/mycel)
+
+![More from MyCelium](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/h-more-from-mycelium.png)
+
+[![Christmas Presents](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/row-christmas-presents.png)](https://www.curseforge.com/minecraft/mc-mods/myceliumggs-christmas-presents)[![Better Pets](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/row-better-pets.png)](https://www.curseforge.com/minecraft/mc-mods/better-pets)[![Dark Mode](https://raw.githubusercontent.com/MyCelium-GG/Snowman/main/docs/img/page/row-dark-mode.png)](https://www.curseforge.com/minecraft/mc-mods/dark-mode)
