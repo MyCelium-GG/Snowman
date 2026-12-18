@@ -15,8 +15,8 @@ public final class ClientSnowmen {
     private ClientSnowmen() {
     }
 
-    public static void register() {
-        ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
+    public static void register(ModLoadingContext context) {
+        context.registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
                 () -> new ConfigScreenHandler.ConfigScreenFactory(
                         (Minecraft minecraft, Screen parent) -> ClientHooks.createConfigScreen(parent, SnowmenMod.ID)));
         RegisterKeyMappingsEvent.BUS.addListener(event -> event.register(SnowmenClient.ROTATE_KEY));
