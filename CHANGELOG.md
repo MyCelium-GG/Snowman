@@ -1,6 +1,10 @@
 # Changelog
 
-## [Unreleased]
+## [1.3.4] - 2026-12-18
+
+### Changed
+- NeoForge and Forge: also for Minecraft 26.4.1.
+- Requires Mycel 1.9.2 or newer.
 
 ### Fixed
 - Forge 26.4: no more crash at startup on Forge 26.4-67.0.6 and newer, which includes Forge for 26.4.1 (Forge removed the call the mod used to add its settings screen).
